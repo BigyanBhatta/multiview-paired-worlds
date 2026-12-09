@@ -5,6 +5,7 @@ In each pair, camera 1 sees exactly the same image (bit-identical), but in world
 so the other cameras see a different scene. A model that uses the other views should change its answer between the two worlds.
 
 This repo renders the paired worlds, builds and scores the VLM questions, and runs and scores eight 3D reconstruction models.
+It is the code for the rendered-scene experiments of the paper *Same First Image, Different Geometry: A Forced-Perspective Test of Multi-View Vision-Language Models* (Bigyan Bhatta, 2026).
 
 ## Setup
 
@@ -42,7 +43,8 @@ python render/render_cell.py --scene flat --background support --target abo  --f
 python render/render_cell.py --scene flat --background support --target rock --first 320 --count 18 --samples 512 --orbit-sets default --output renders/sweep-flat-rock
 ```
 
-Each cell gets one dataset per conflict size, `r1.15-default` ... `r3-default`. The first 16 accepted layouts of each cell are used.
+Each cell gets one dataset per conflict size, `r1.15-default` ... `r3-default`. The first 16 accepted layouts of each cell are used;
+the Italian Flat everyday-object cell yields only 15, so the paper has 79 layouts.
 
 ## VLMs
 
@@ -58,7 +60,9 @@ python vlm/run_gemini.py --items data/items/items-study.jsonl --model gemini-3.8
 python vlm/run_qwen.py   --items data/items/items-study.jsonl --model Qwen/Qwen3-VL-8B-Instruct --out data/responses/qwen3-vl-8b.jsonl
 ```
 
-Models in the paper: Gemini 3.8 Flash, Gemini 3.1 Pro (preview), Qwen2.5-VL-7B, Qwen2.5-VL-32B (`--load-4bit`), Qwen3-VL-8B.
+Models in the paper that these runners cover: Gemini 3.8 Flash, Gemini 3.1 Pro (preview), Gemini 4 Argon, Qwen2.5-VL-7B,
+Qwen2.5-VL-32B (`--load-4bit`), Qwen3-VL-8B. The geometry-encoder VLMs (Spatial-MLLM, VG-LLM and their base Qwen2.5-VL-3B)
+and the real-ball study are not included.
 
 Score (see `python vlm/score.py -h` for all tests):
 
