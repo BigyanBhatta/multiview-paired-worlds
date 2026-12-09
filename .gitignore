@@ -1,0 +1,9 @@
+assets/
+renders/
+data/
+outputs/
+external/
+checkpoints/
+.cache/
+__pycache__/
+*.pyc
