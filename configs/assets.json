@@ -1,0 +1,49 @@
+{
+  "scenes": {
+    "classroom": {
+      "path": "classroom/classroom.blend",
+      "source": "Blender demo files: Classroom (Christophe Seux, CC0)"
+    },
+    "flat": {
+      "path": "flat/flat-archiviz.blend",
+      "source": "Blender demo files: Italian Flat (Flavio Della Tommasa, CC-BY)",
+      "sha256": "0027fcbd73411cce7f49b3d86c22c03d18980e22641083da9d8ba82d9fc94e25"
+    }
+  },
+  "reference_object": "B071225BBS",
+  "abo_objects": [
+    "B01LR5RVYE",
+    "B073PB1H88",
+    "B075HR7LD2",
+    "B075HR7LHQ",
+    "B075HWBL9Q",
+    "B075HWDSDK",
+    "B075HWTX4Z",
+    "B075HX7JB2",
+    "B075HXHKTZ",
+    "B075HXHKVF",
+    "B075X2LLWF",
+    "B076V9MWFL",
+    "B076VG6LF3",
+    "B07B8PXTSY",
+    "B07MF1NJ7Q",
+    "B07MF1SFKD",
+    "B07QB8L3L5",
+    "B07QC6VKWB",
+    "B07QD6ZV84",
+    "B07QD6ZWTP",
+    "B0842LM2DN"
+  ],
+  "rocks": [
+    "moon_rock_01",
+    "moon_rock_02",
+    "moon_rock_03",
+    "moon_rock_04",
+    "moon_rock_05",
+    "moon_rock_06",
+    "moon_rock_07",
+    "namaqualand_boulder_02",
+    "namaqualand_boulder_03",
+    "namaqualand_boulder_04"
+  ]
+}
