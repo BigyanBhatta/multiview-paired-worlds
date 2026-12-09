@@ -13,6 +13,7 @@ pip install -r requirements.txt
 pip install --no-deps uniception==0.1.7     # MapAnything only
 ```
 
+Python 3.10. The reconstruction runs need Linux and an NVIDIA GPU.
 Rendering needs [Blender 4.2.3](https://download.blender.org/release/Blender4.2/) on `PATH` (or pass `--blender`).
 
 Assets go in `assets/`:
