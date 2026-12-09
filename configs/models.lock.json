@@ -1,0 +1,136 @@
+{
+  "resolution": 518,
+  "models": {
+    "vggt": {
+      "source_url": "https://github.com/facebookresearch/vggt.git",
+      "source_dir": "external/vggt",
+      "source_revision": "a288dd0f14786c93483e45524328726ab7b1b4ce",
+      "source_package_root": ".",
+      "repo_id": "facebook/VGGT-1B",
+      "checkpoint_revision": "860abec7937da0a4c03c41d3c269c366e82abdf9",
+      "checkpoint_dir": "checkpoints/vggt",
+      "weights_file": "model.safetensors",
+      "weights_size_bytes": 5026367224,
+      "weights_sha256": "f164acf60724910d8fe1578bb499d800850c7bb0948db7555c413f9fbe60467e",
+      "config_sha256": "a73e929a168b900546a84fe88cd70dfaaf2f8e39cf77355b12984eaa686f3855",
+      "model_card_license": "cc-by-nc-4.0"
+    },
+    "vggt_omega": {
+      "source_url": "https://github.com/facebookresearch/vggt-omega.git",
+      "source_dir": "external/vggt-omega",
+      "source_revision": "48b23c8ce72c9a8fcf987f0d7f43d8e4870759f6",
+      "source_package_root": ".",
+      "repo_id": "facebook/VGGT-Omega",
+      "checkpoint_revision": "1041e80fc0e911235d3426b0a3d9a81075111a53",
+      "checkpoint_dir": "checkpoints/vggt-omega",
+      "weights_file": "vggt_omega_1b_416_reproduce.pt",
+      "weights_size_bytes": 4576703488,
+      "weights_sha256": "e900833330eb0e570e10543e6108d0dd704fa7c8dbc32738a645987875298896",
+      "config_sha256": null,
+      "model_card_license": "FAIR Noncommercial Research License (gated: request access on Hugging Face)"
+    },
+    "pi3": {
+      "source_url": "https://github.com/yyfz/Pi3.git",
+      "source_dir": "external/Pi3",
+      "source_revision": "9fa3ddb3f8d53041f8b2738df404f62223bbaa7b",
+      "source_package_root": ".",
+      "repo_id": "yyfz233/Pi3",
+      "checkpoint_revision": "ae722e7039287d0c8fde9f11f197f804f44b510c",
+      "checkpoint_dir": "checkpoints/pi3",
+      "weights_file": "model.safetensors",
+      "weights_size_bytes": 3834909248,
+      "weights_sha256": "33580e4702ac671558aedeab1148fd08118f7ce45bdbeb99f3e3cf340062875d",
+      "config_sha256": "afc2626e3e7b25d27d08701ab9ff8a91a98fcd68441a86287803f3a73566c865",
+      "model_card_license": "bsd-2-clause"
+    },
+    "pi3x": {
+      "source_url": "https://github.com/yyfz/Pi3.git",
+      "source_dir": "external/Pi3",
+      "source_revision": "9fa3ddb3f8d53041f8b2738df404f62223bbaa7b",
+      "source_package_root": ".",
+      "repo_id": "yyfz233/Pi3X",
+      "checkpoint_revision": "bb1deea4d7423de5b30691739cb451a3f57dc1d5",
+      "checkpoint_dir": "checkpoints/pi3x",
+      "weights_file": "model.safetensors",
+      "weights_size_bytes": 5440325620,
+      "weights_sha256": "69972d6e1c4492cb4d737a84fe940e357087d81c52f5c9b7c160b49c1f41669a",
+      "config_sha256": "0e7d23382f8dc98b6eb15c546a5cb6bfe0021e290d43d72adb0842d57b031967",
+      "model_card_license": "cc-by-nc-4.0"
+    },
+    "mapanything": {
+      "source_url": "https://github.com/facebookresearch/map-anything.git",
+      "source_dir": "external/map-anything",
+      "source_revision": "3d10cf7a3016fc0f9bb13a071ee66c47b10be0d9",
+      "source_package_root": ".",
+      "repo_id": "facebook/map-anything",
+      "checkpoint_revision": "a1d87e9086706fb9974f3be5a3e3a0ca5401c5aa",
+      "checkpoint_dir": "checkpoints/mapanything",
+      "weights_file": "model.safetensors",
+      "weights_size_bytes": 4914062480,
+      "weights_sha256": "981f060c64664dff3272b5f5a823d350abe71a2f144444db4cfc325f3ed5a3a0",
+      "config_sha256": "65701d09d99ed37a21d295f0d138978b3d584ab3bccdbcb4a2853da212b676c5",
+      "encoder_source_url": "https://github.com/facebookresearch/dinov2.git",
+      "encoder_source_dir": "external/dinov2",
+      "encoder_source_revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+      "uniception_version": "0.1.7",
+      "model_card_license": "cc-by-nc-4.0"
+    },
+    "da3": {
+      "source_url": "https://github.com/ByteDance-Seed/Depth-Anything-3.git",
+      "source_dir": "external/Depth-Anything-3",
+      "source_revision": "3d835ec1a5802d64a8b8b15f817a1ab54809bfe4",
+      "source_package_root": "src",
+      "repo_id": "depth-anything/DA3-LARGE-1.1",
+      "checkpoint_revision": "0e109ae307c5982f319a67cf6f9f99ccdc0ec97c",
+      "checkpoint_dir": "checkpoints/da3",
+      "weights_file": "model.safetensors",
+      "weights_size_bytes": 1643843860,
+      "weights_sha256": "739905c423cf0d6ccaf9e61a8401d82ba1ac32d7f4d3ee6dca8f92b377633f64",
+      "config_sha256": "744dcaf53859490ed92fc6cb98d68d3daf624b8c54533aaf604bdb53f06321f5",
+      "model_card_license": "apache-2.0"
+    },
+    "da3nested": {
+      "source_url": "https://github.com/ByteDance-Seed/Depth-Anything-3.git",
+      "source_dir": "external/Depth-Anything-3",
+      "source_revision": "3d835ec1a5802d64a8b8b15f817a1ab54809bfe4",
+      "source_package_root": "src",
+      "repo_id": "depth-anything/DA3NESTED-GIANT-LARGE-1.1",
+      "checkpoint_revision": "b2359bdf726fb44ef62acca04d629dcf158053e7",
+      "checkpoint_dir": "checkpoints/da3nested",
+      "weights_file": "model.safetensors",
+      "weights_size_bytes": 6759558100,
+      "weights_sha256": "8ebe871a022ed58d2fc8fdfb2ebdb31d57b60fe39611c849095851a7b7c6020c",
+      "config_sha256": "09adf89474017e717bc05aa86fd3a378708ba8914b036d61874eced328069468",
+      "extra_site_dir": "external/site/da3nested-site",
+      "extra_packages": {
+        "evo": {
+          "version": "1.37.1"
+        }
+      },
+      "model_card_license": "cc-by-nc-4.0"
+    },
+    "fast3r": {
+      "source_url": "https://github.com/facebookresearch/fast3r.git",
+      "source_dir": "external/fast3r",
+      "source_revision": "33104d4b5b8df43795ecded236194958bbdac572",
+      "source_package_root": ".",
+      "repo_id": "jedyang97/Fast3R_ViT_Large_512",
+      "checkpoint_revision": "a2c770b768ceb3a53c36c4f7a3619db0413dc3a1",
+      "checkpoint_dir": "checkpoints/fast3r",
+      "weights_file": "model.safetensors",
+      "weights_size_bytes": 2590286416,
+      "weights_sha256": "1357d42e74539ba03510ea1986c7464a7facf17157779e2b7ebd6284e79e0427",
+      "config_sha256": "88edc53ba652ad835b86af27d980a46808d722b4d8f9d0d4360d05c789ada92b",
+      "extra_site_dir": "external/site/fast3r-site",
+      "extra_packages": {
+        "lightning": {
+          "version": "2.5.5"
+        },
+        "roma": {
+          "version": "1.5.4"
+        }
+      },
+      "model_card_license": "other (fair-nc): FAIR Noncommercial Research License, source LICENSE and model card"
+    }
+  }
+}
